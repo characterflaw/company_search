@@ -1,4 +1,4 @@
-# QA openings report — 2026-12-01_tue
+# QA openings report — 2026-12-02_wed
 
 Baseline run: **no**
 
